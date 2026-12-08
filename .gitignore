@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite database (rebuilt from sql/00_schema_and_load.sql)
+data/churn.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
