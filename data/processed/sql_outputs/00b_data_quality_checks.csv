@@ -1,0 +1,7 @@
+check_name,metric_value,status
+total_rows,7043,PASS
+duplicate_customer_ids,0,PASS
+null_critical_fields,0,PASS
+invalid_churn_flag_mismatch,0,PASS
+negative_tenure_or_charges,0,PASS
+uncollapsed_service_labels,0,PASS

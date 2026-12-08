@@ -9,8 +9,8 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# SQLite database (rebuilt from sql/00_schema_and_load.sql)
-data/churn.db
+# Environment variables
+.env
 
 # OS / IDE
 .DS_Store

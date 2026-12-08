@@ -1,0 +1,16 @@
+contract,internet_service,tech_support,customer_count,churned_count,churn_pct,avg_monthly_charges,monthly_revenue_lost
+Month-to-month,Fiber optic,No,1796,1033,57.52,85.49,88165.75
+Month-to-month,Fiber optic,Yes,332,129,38.86,95.28,12316.25
+Month-to-month,DSL,No,884,317,35.86,47.5,14216.5
+Month-to-month,DSL,Yes,339,77,22.71,57.32,4150.75
+One year,Fiber optic,Yes,226,46,20.35,102.1,4870.75
+Month-to-month,No,No,524,99,18.89,20.41,1997.85
+One year,Fiber optic,No,313,58,18.53,96.38,5701.2
+One year,DSL,No,244,24,9.84,57.48,1328.7
+One year,DSL,Yes,326,29,8.9,64.33,2027.55
+Two year,Fiber optic,No,121,10,8.26,98.79,1033.85
+Two year,Fiber optic,Yes,308,21,6.82,106.84,2212.25
+Two year,DSL,No,115,4,3.48,64.01,263.8
+One year,No,No,364,9,2.47,20.82,190.25
+Two year,DSL,Yes,513,8,1.56,71.91,541.9
+Two year,No,No,638,5,0.78,21.78,113.5

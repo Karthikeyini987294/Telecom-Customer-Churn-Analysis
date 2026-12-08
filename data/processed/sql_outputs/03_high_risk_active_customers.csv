@@ -1,0 +1,417 @@
+customer_id,tenure,tenure_group,contract,internet_service,tech_support,payment_method,monthly_charges,annualized_revenue_at_risk,clv_proxy
+8016-NCFVO,55,49-72,Month-to-month,Fiber optic,Yes,Electronic check,116.5,1398.0,6407.5
+9659-QEQSY,45,25-48,Month-to-month,Fiber optic,Yes,Electronic check,115.65,1387.8,5204.25
+6710-HSJRD,61,49-72,Month-to-month,Fiber optic,Yes,Electronic check,114.1,1369.2,6960.1
+0771-WLCLA,16,13-24,Month-to-month,Fiber optic,Yes,Electronic check,112.95,1355.4,1807.2
+9481-IEBZY,72,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),112.9,1354.8,8128.8
+2587-EKXTS,44,25-48,Month-to-month,Fiber optic,No,Electronic check,111.5,1338.0,4906.0
+7130-YXBRO,48,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),111.45,1337.4,5349.6
+3292-PBZEJ,11,0-12,Month-to-month,Fiber optic,Yes,Electronic check,111.4,1336.8,1225.4
+6168-YBYNP,59,49-72,Month-to-month,Fiber optic,Yes,Electronic check,111.35,1336.2,6569.65
+2067-QYTCF,64,49-72,Month-to-month,Fiber optic,Yes,Electronic check,111.15,1333.8,7113.6
+6067-NGCEU,65,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),111.05,1332.6,7218.25
+6030-REHUX,28,25-48,Month-to-month,Fiber optic,Yes,Electronic check,110.85,1330.2,3103.8
+1320-REHCS,52,49-72,Month-to-month,Fiber optic,Yes,Electronic check,110.75,1329.0,5759.0
+7576-JMYWV,46,25-48,Month-to-month,Fiber optic,Yes,Electronic check,110.2,1322.4,5069.2
+2931-SVLTV,40,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),110.1,1321.2,4404.0
+3174-RKMOW,35,25-48,Month-to-month,Fiber optic,Yes,Electronic check,109.95,1319.4,3848.25
+0177-PXBAT,33,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),109.9,1318.8,3626.7
+1656-DRSMG,63,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),109.85,1318.2,6920.55
+0237-YFUTL,50,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),109.65,1315.8,5482.5
+1061-PNTHC,56,49-72,Month-to-month,Fiber optic,Yes,Mailed check,109.6,1315.2,6137.6
+4176-FXYBO,54,49-72,Month-to-month,Fiber optic,No,Electronic check,109.55,1314.6,5915.7
+2522-AHJXR,60,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),109.45,1313.4,6567.0
+9052-VKDUW,65,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),109.4,1312.8,7111.0
+7537-CBQUZ,63,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),109.4,1312.8,6892.2
+9278-VZKCD,52,49-72,Month-to-month,Fiber optic,No,Electronic check,109.1,1309.2,5673.2
+8495-LJDFO,64,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),108.95,1307.4,6972.8
+9971-ZWPBF,34,25-48,Month-to-month,Fiber optic,Yes,Electronic check,108.9,1306.8,3702.6
+3761-FLYZI,65,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),108.8,1305.6,7072.0
+2027-WKXMW,63,49-72,Month-to-month,Fiber optic,Yes,Electronic check,108.75,1305.0,6851.25
+2144-BFDSO,50,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),108.75,1305.0,5437.5
+1216-BGTSP,45,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),108.45,1301.4,4880.25
+1110-KYLGQ,63,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),108.25,1299.0,6819.75
+1074-AMIOH,53,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),108.25,1299.0,5737.25
+4329-YPDDQ,20,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),108.2,1298.4,2164.0
+3657-COGMW,52,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),108.1,1297.2,5621.2
+2081-VEYEH,3,0-12,Month-to-month,Fiber optic,Yes,Electronic check,107.95,1295.4,323.85
+5760-IFJOZ,3,0-12,Month-to-month,Fiber optic,No,Mailed check,107.95,1295.4,323.85
+1833-TCXKK,45,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),107.75,1293.0,4848.75
+7821-DPRQE,68,49-72,Month-to-month,Fiber optic,Yes,Electronic check,107.7,1292.4,7323.6
+0114-PEGZZ,33,25-48,Month-to-month,Fiber optic,No,Electronic check,107.55,1290.6,3549.15
+2615-YVMYX,71,49-72,Month-to-month,Fiber optic,No,Electronic check,107.5,1290.0,7632.5
+8800-ZKRFW,30,25-48,Month-to-month,Fiber optic,Yes,Electronic check,107.5,1290.0,3225.0
+4716-HHKQH,20,13-24,Month-to-month,Fiber optic,Yes,Electronic check,107.05,1284.6,2141.0
+9137-UIYPG,35,25-48,Month-to-month,Fiber optic,Yes,Electronic check,106.9,1282.8,3741.5
+6591-QGOYB,17,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),106.65,1279.8,1813.05
+4010-YLMVT,56,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),106.6,1279.2,5969.6
+9822-WMWVG,41,25-48,Month-to-month,Fiber optic,Yes,Electronic check,106.5,1278.0,4366.5
+8535-SFUTN,61,49-72,Month-to-month,Fiber optic,No,Electronic check,106.45,1277.4,6493.45
+7048-GXDAY,39,25-48,Month-to-month,Fiber optic,No,Electronic check,106.4,1276.8,4149.6
+1552-AAGRX,30,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),106.4,1276.8,3192.0
+4220-TINQT,61,49-72,Month-to-month,Fiber optic,Yes,Electronic check,106.35,1276.2,6487.35
+5630-IXDXV,47,25-48,Month-to-month,Fiber optic,No,Electronic check,106.35,1276.2,4998.45
+1548-FEHVL,61,49-72,Month-to-month,Fiber optic,No,Electronic check,106.2,1274.4,6478.2
+6377-WHAOX,60,49-72,Month-to-month,Fiber optic,No,Electronic check,106.15,1273.8,6369.0
+5804-HYIEZ,70,49-72,Month-to-month,Fiber optic,No,Electronic check,106.05,1272.6,7423.5
+5647-FXOTP,60,49-72,Month-to-month,Fiber optic,No,Electronic check,105.9,1270.8,6354.0
+1104-TNLZA,28,25-48,Month-to-month,Fiber optic,Yes,Electronic check,105.8,1269.6,2962.4
+1421-HCERK,30,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),105.7,1268.4,3171.0
+5339-TJFEK,62,49-72,Month-to-month,Fiber optic,No,Electronic check,105.5,1266.0,6541.0
+5129-JLPIS,25,25-48,Month-to-month,Fiber optic,Yes,Electronic check,105.5,1266.0,2637.5
+8677-HDZEE,56,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),105.45,1265.4,5905.2
+4191-XOVOM,63,49-72,Month-to-month,Fiber optic,Yes,Electronic check,105.4,1264.8,6640.2
+0899-WZRSD,56,49-72,Month-to-month,Fiber optic,Yes,Mailed check,105.35,1264.2,5899.6
+2697-NQBPF,34,25-48,Month-to-month,Fiber optic,Yes,Electronic check,105.35,1264.2,3581.9
+2133-TSRRM,34,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),105.35,1264.2,3581.9
+8059-UDZFY,33,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),105.35,1264.2,3476.55
+5947-SGKCL,15,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),105.35,1264.2,1580.25
+7145-FEJWU,12,0-12,Month-to-month,Fiber optic,No,Electronic check,105.3,1263.6,1263.6
+6734-GMPVK,5,0-12,Month-to-month,Fiber optic,No,Electronic check,105.3,1263.6,526.5
+6891-JPYFF,48,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),105.25,1263.0,5052.0
+1469-LBJQJ,66,49-72,Month-to-month,Fiber optic,No,Electronic check,105.2,1262.4,6943.2
+9408-HRXRK,45,25-48,Month-to-month,Fiber optic,No,Electronic check,105.15,1261.8,4731.75
+5118-MUEYH,48,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),105.1,1261.2,5044.8
+2874-YXVVA,34,25-48,Month-to-month,Fiber optic,Yes,Electronic check,105.1,1261.2,3573.4
+5055-MGMGF,65,49-72,Month-to-month,Fiber optic,No,Electronic check,105.05,1260.6,6828.25
+3197-ARFOY,19,13-24,Month-to-month,Fiber optic,Yes,Mailed check,105.0,1260.0,1995.0
+3170-GWYKC,60,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),104.95,1259.4,6297.0
+2786-GCDPI,50,49-72,Month-to-month,Fiber optic,Yes,Electronic check,104.95,1259.4,5247.5
+2883-ILGWO,57,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),104.9,1258.8,5979.3
+4840-ORQXB,56,49-72,Month-to-month,Fiber optic,No,Electronic check,104.75,1257.0,5866.0
+9927-DSWDF,22,13-24,Month-to-month,Fiber optic,Yes,Electronic check,104.6,1255.2,2301.2
+8552-OBVRU,48,25-48,Month-to-month,Fiber optic,Yes,Electronic check,104.5,1254.0,5016.0
+8123-QBNAZ,36,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),104.5,1254.0,3762.0
+8818-DOPVL,46,25-48,Month-to-month,Fiber optic,No,Electronic check,104.45,1253.4,4804.7
+5995-SNNEW,23,13-24,Month-to-month,Fiber optic,No,Electronic check,104.45,1253.4,2402.35
+2080-CAZNM,41,25-48,Month-to-month,Fiber optic,No,Electronic check,104.4,1252.8,4280.4
+2378-VTKDH,65,49-72,Month-to-month,Fiber optic,No,Electronic check,104.35,1252.2,6782.75
+1550-EENBN,31,25-48,Month-to-month,Fiber optic,No,Electronic check,104.35,1252.2,3234.85
+5956-YHHRX,21,13-24,Month-to-month,Fiber optic,No,Electronic check,104.35,1252.2,2191.35
+2360-RDGRO,65,49-72,Month-to-month,Fiber optic,No,Electronic check,104.25,1251.0,6776.25
+9168-INPSZ,44,25-48,Month-to-month,Fiber optic,Yes,Electronic check,104.15,1249.8,4582.6
+8313-NDOIA,24,13-24,Month-to-month,Fiber optic,No,Electronic check,104.15,1249.8,2499.6
+6353-BRMMA,54,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),104.1,1249.2,5621.4
+3384-CTMSF,47,25-48,Month-to-month,Fiber optic,No,Electronic check,104.1,1249.2,4892.7
+2107-FBPTK,30,25-48,Month-to-month,Fiber optic,No,Electronic check,104.1,1249.2,3123.0
+3001-UNBTL,29,25-48,Month-to-month,Fiber optic,No,Electronic check,103.95,1247.4,3014.55
+2038-LLMLM,48,25-48,Month-to-month,Fiber optic,Yes,Electronic check,103.85,1246.2,4984.8
+7181-OQCUT,21,13-24,Month-to-month,Fiber optic,No,Mailed check,103.85,1246.2,2180.85
+9919-YLNNG,42,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),103.8,1245.6,4359.6
+3413-DHLPB,60,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),103.75,1245.0,6225.0
+3005-TYFRD,55,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),103.65,1243.8,5700.75
+3932-IJWDZ,45,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),103.65,1243.8,4664.25
+2832-KJCRD,38,25-48,Month-to-month,Fiber optic,Yes,Electronic check,103.65,1243.8,3938.7
+9129-UXERG,18,13-24,Month-to-month,Fiber optic,Yes,Credit card (automatic),103.6,1243.2,1864.8
+7426-GSWPO,64,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),103.5,1242.0,6624.0
+1035-IPQPU,63,49-72,Month-to-month,Fiber optic,No,Electronic check,103.5,1242.0,6520.5
+4298-OYIFC,15,13-24,Month-to-month,Fiber optic,Yes,Electronic check,103.45,1241.4,1551.75
+3086-RUCRN,66,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),103.1,1237.2,6804.6
+2018-PZKMU,9,0-12,Month-to-month,Fiber optic,Yes,Electronic check,103.1,1237.2,927.9
+4188-FRABG,57,49-72,Month-to-month,Fiber optic,Yes,Electronic check,103.05,1236.6,5873.85
+4062-HBMOS,52,49-72,Month-to-month,Fiber optic,No,Electronic check,103.05,1236.6,5358.6
+4983-CLMLV,52,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),102.7,1232.4,5340.4
+3352-ALMCK,40,25-48,Month-to-month,Fiber optic,No,Mailed check,102.65,1231.8,4106.0
+2439-LYPMQ,38,25-48,Month-to-month,Fiber optic,No,Electronic check,102.6,1231.2,3898.8
+9547-ITEFG,9,0-12,Month-to-month,Fiber optic,No,Credit card (automatic),102.6,1231.2,923.4
+0365-BZUWY,17,13-24,Month-to-month,Fiber optic,No,Electronic check,102.55,1230.6,1743.35
+7233-DRTRF,63,49-72,Month-to-month,Fiber optic,No,Electronic check,102.4,1228.8,6451.2
+4238-JSSWH,35,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),102.05,1224.6,3571.75
+3629-ZNKXA,17,13-24,Month-to-month,Fiber optic,No,Electronic check,101.8,1221.6,1730.6
+8903-WMRNW,15,13-24,Month-to-month,Fiber optic,No,Electronic check,101.75,1221.0,1526.25
+5628-RKIFK,49,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),101.55,1218.6,4975.95
+1028-FFNJK,30,25-48,Month-to-month,Fiber optic,Yes,Electronic check,101.5,1218.0,3045.0
+8118-TJAFG,9,0-12,Month-to-month,Fiber optic,Yes,Electronic check,101.5,1218.0,913.5
+2692-BUCFV,29,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),101.45,1217.4,2942.05
+2452-KDRRH,67,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),101.4,1216.8,6793.8
+2603-HVKCG,31,25-48,Month-to-month,Fiber optic,No,Electronic check,101.4,1216.8,3143.4
+4553-DVPZG,62,49-72,Month-to-month,Fiber optic,No,Electronic check,101.35,1216.2,6283.7
+2809-ZMYOQ,32,25-48,Month-to-month,Fiber optic,No,Electronic check,101.35,1216.2,3243.2
+7748-UMTRK,30,25-48,Month-to-month,Fiber optic,Yes,Electronic check,101.3,1215.6,3039.0
+6693-FRIRW,18,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),101.3,1215.6,1823.4
+0147-ESWWR,39,25-48,Month-to-month,Fiber optic,Yes,Electronic check,101.25,1215.0,3948.75
+8378-LKJAF,38,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),101.15,1213.8,3843.7
+3167-SNQPL,38,25-48,Month-to-month,Fiber optic,No,Electronic check,101.15,1213.8,3843.7
+7901-TBKJX,56,49-72,Month-to-month,Fiber optic,No,Electronic check,101.05,1212.6,5658.8
+2040-VZIKE,49,49-72,Month-to-month,Fiber optic,No,Mailed check,100.85,1210.2,4941.65
+0899-LIIBW,34,25-48,Month-to-month,Fiber optic,No,Electronic check,100.85,1210.2,3428.9
+4132-KALRO,4,0-12,Month-to-month,Fiber optic,Yes,Mailed check,100.85,1210.2,403.4
+1013-QCWAM,66,49-72,Month-to-month,Fiber optic,No,Electronic check,100.8,1209.6,6652.8
+6851-WEFYX,35,25-48,Month-to-month,Fiber optic,No,Electronic check,100.8,1209.6,3528.0
+9079-LWTFD,47,25-48,Month-to-month,Fiber optic,Yes,Mailed check,100.75,1209.0,4735.25
+7587-AOVVU,27,25-48,Month-to-month,Fiber optic,Yes,Electronic check,100.75,1209.0,2720.25
+7315-WYOAW,13,13-24,Month-to-month,Fiber optic,Yes,Electronic check,100.75,1209.0,1309.75
+0265-PSUAE,16,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),100.7,1208.4,1611.2
+7392-YYPYJ,22,13-24,Month-to-month,Fiber optic,No,Electronic check,100.65,1207.8,2214.3
+8384-FZBJK,57,49-72,Month-to-month,Fiber optic,No,Electronic check,100.6,1207.2,5734.2
+1932-UEDCX,33,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),100.6,1207.2,3319.8
+6481-ESCNL,29,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),100.55,1206.6,2915.95
+0434-CSFON,47,25-48,Month-to-month,Fiber optic,No,Electronic check,100.5,1206.0,4723.5
+7714-YXSMB,26,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),100.5,1206.0,2613.0
+6116-RFVHN,34,25-48,Month-to-month,Fiber optic,No,Electronic check,100.45,1205.4,3415.3
+4998-IKFSE,30,25-48,Month-to-month,Fiber optic,No,Electronic check,100.45,1205.4,3013.5
+6847-KJLTS,58,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),100.4,1204.8,5823.2
+1641-RQDAY,32,25-48,Month-to-month,Fiber optic,No,Electronic check,100.4,1204.8,3212.8
+1482-OXZSY,30,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),100.4,1204.8,3012.0
+0722-SVSFK,7,0-12,Month-to-month,Fiber optic,Yes,Electronic check,100.4,1204.8,702.8
+2800-QQUSO,42,25-48,Month-to-month,Fiber optic,Yes,Electronic check,100.3,1203.6,4212.6
+5816-QVHRX,37,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),100.3,1203.6,3711.1
+7379-FNIUJ,2,0-12,Month-to-month,Fiber optic,No,Electronic check,100.2,1202.4,200.4
+9094-AZPHK,15,13-24,Month-to-month,Fiber optic,No,Electronic check,100.15,1201.8,1502.25
+2754-SDJRD,8,0-12,Month-to-month,Fiber optic,Yes,Credit card (automatic),100.15,1201.8,801.2
+2669-OIDSD,48,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),100.05,1200.6,4802.4
+1666-JXLKU,37,25-48,Month-to-month,Fiber optic,No,Electronic check,100.05,1200.6,3701.85
+8709-KRDVL,33,25-48,Month-to-month,Fiber optic,No,Electronic check,100.0,1200.0,3300.0
+0089-IIQKO,39,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),99.95,1199.4,3898.05
+4686-UXDML,21,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),99.85,1198.2,2096.85
+8785-CJSHH,60,49-72,Month-to-month,Fiber optic,No,Electronic check,99.8,1197.6,5988.0
+8631-WUXGY,46,25-48,Month-to-month,Fiber optic,No,Electronic check,99.8,1197.6,4590.8
+0420-HLGXF,39,25-48,Month-to-month,Fiber optic,No,Electronic check,99.75,1197.0,3890.25
+4128-ETESU,47,25-48,Month-to-month,Fiber optic,No,Electronic check,99.7,1196.4,4685.9
+6215-NQCPY,15,13-24,Month-to-month,Fiber optic,No,Electronic check,99.7,1196.4,1495.5
+2674-MLXMN,71,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),99.65,1195.8,7075.15
+8468-EHYJA,57,49-72,Month-to-month,Fiber optic,No,Electronic check,99.65,1195.8,5680.05
+0447-RXSGD,24,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),99.65,1195.8,2391.6
+6627-CFOSN,59,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),99.45,1193.4,5867.55
+0487-RPVUM,61,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),99.4,1192.8,6063.4
+9732-EQMWY,49,49-72,Month-to-month,Fiber optic,No,Electronic check,99.4,1192.8,4870.6
+3524-WQDSG,43,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),99.3,1191.6,4269.9
+4445-ZJNMU,9,0-12,Month-to-month,Fiber optic,No,Credit card (automatic),99.3,1191.6,893.7
+9974-JFBHQ,64,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),99.15,1189.8,6345.6
+2227-JRSJX,21,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),99.15,1189.8,2082.15
+8065-BVEPF,65,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),99.1,1189.2,6441.5
+5331-RGMTT,54,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),99.05,1188.6,5348.7
+3588-WSTTJ,35,25-48,Month-to-month,Fiber optic,No,Electronic check,99.05,1188.6,3466.75
+2277-DJJDL,60,49-72,Month-to-month,Fiber optic,Yes,Electronic check,99.0,1188.0,5940.0
+5649-RXQTV,51,49-72,Month-to-month,Fiber optic,No,Electronic check,99.0,1188.0,5049.0
+2675-DHUTR,58,49-72,Month-to-month,Fiber optic,No,Electronic check,98.9,1186.8,5736.2
+1751-NCDLI,46,25-48,Month-to-month,Fiber optic,No,Electronic check,98.85,1186.2,4547.1
+6088-BXMRG,32,25-48,Month-to-month,Fiber optic,No,Electronic check,98.85,1186.2,3163.2
+3312-UUMZW,32,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),98.85,1186.2,3163.2
+0468-YRPXN,29,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),98.8,1185.6,2865.2
+1427-VERSM,56,49-72,Month-to-month,Fiber optic,Yes,Electronic check,98.7,1184.4,5527.2
+6988-CJEYV,49,49-72,Month-to-month,Fiber optic,No,Electronic check,98.7,1184.4,4836.3
+9133-AYJZG,23,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),98.7,1184.4,2270.1
+6559-PDZLR,26,25-48,Month-to-month,Fiber optic,Yes,Electronic check,98.65,1183.8,2564.9
+2208-UGTGR,56,49-72,Month-to-month,Fiber optic,No,Electronic check,98.6,1183.2,5521.6
+3211-AAPKX,20,13-24,Month-to-month,Fiber optic,Yes,Mailed check,98.55,1182.6,1971.0
+3545-CNWRG,49,49-72,Month-to-month,Fiber optic,No,Electronic check,98.35,1180.2,4819.15
+4472-VESGY,52,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),98.15,1177.8,5103.8
+2665-NPTGL,26,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),98.1,1177.2,2550.6
+5312-UXESG,41,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),98.05,1176.6,4020.05
+4947-DSMXK,34,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),97.7,1172.4,3321.8
+5740-YHGTW,70,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),97.55,1170.6,6828.5
+6645-MXQJT,2,0-12,Month-to-month,Fiber optic,No,Electronic check,97.1,1165.2,194.2
+3898-GUYTS,45,25-48,Month-to-month,Fiber optic,Yes,Electronic check,97.05,1164.6,4367.25
+3644-QXEHN,13,13-24,Month-to-month,Fiber optic,No,Electronic check,97.0,1164.0,1261.0
+5827-MWCZK,56,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),96.95,1163.4,5429.2
+3323-CPBWR,23,13-24,Month-to-month,Fiber optic,Yes,Credit card (automatic),96.9,1162.8,2228.7
+4007-NHVHI,56,49-72,Month-to-month,Fiber optic,No,Electronic check,96.85,1162.2,5423.6
+9290-SHCMB,13,13-24,Month-to-month,Fiber optic,No,Electronic check,96.85,1162.2,1259.05
+9909-IDLEK,20,13-24,Month-to-month,Fiber optic,Yes,Mailed check,96.8,1161.6,1936.0
+0480-BIXDE,19,13-24,Month-to-month,Fiber optic,No,Electronic check,96.8,1161.6,1839.2
+8547-NSBBO,35,25-48,Month-to-month,Fiber optic,Yes,Mailed check,96.75,1161.0,3386.25
+4194-WHFCB,59,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),96.65,1159.8,5702.35
+7813-ZGGAW,31,25-48,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),96.6,1159.2,2994.6
+6635-CPNUN,28,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),96.6,1159.2,2704.8
+2604-IJPDU,20,13-24,Month-to-month,Fiber optic,Yes,Electronic check,96.55,1158.6,1931.0
+4566-NECEV,5,0-12,Month-to-month,Fiber optic,No,Electronic check,96.55,1158.6,482.75
+5937-EORGB,15,13-24,Month-to-month,Fiber optic,No,Electronic check,96.5,1158.0,1447.5
+4657-FWVFY,40,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),96.35,1156.2,3854.0
+9508-ILZDG,34,25-48,Month-to-month,Fiber optic,Yes,Electronic check,96.35,1156.2,3275.9
+4060-LDNLU,7,0-12,Month-to-month,Fiber optic,No,Electronic check,96.2,1154.4,673.4
+9544-PYPSJ,62,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),96.1,1153.2,5958.2
+6862-CQUMB,37,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),96.1,1153.2,3555.7
+9495-SKLKD,45,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.95,1151.4,4317.75
+4647-MUZON,18,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),95.95,1151.4,1727.1
+4989-LIXVT,68,49-72,Month-to-month,Fiber optic,No,Electronic check,95.9,1150.8,6521.2
+6234-PFPXL,22,13-24,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.9,1150.8,2109.8
+7426-RHZGU,9,0-12,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),95.9,1150.8,863.1
+1393-IMKZG,1,0-12,Month-to-month,Fiber optic,Yes,Electronic check,95.85,1150.2,95.85
+0916-QOFDP,14,13-24,Month-to-month,Fiber optic,No,Electronic check,95.8,1149.6,1341.2
+6212-ATMLK,50,49-72,Month-to-month,Fiber optic,No,Electronic check,95.7,1148.4,4785.0
+7011-CVEUC,25,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.7,1148.4,2392.5
+2507-QZPQS,15,13-24,Month-to-month,Fiber optic,Yes,Electronic check,95.7,1148.4,1435.5
+2279-AXJJK,52,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.65,1147.8,4973.8
+3853-LYGAM,17,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),95.65,1147.8,1626.05
+3597-MVHJT,27,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.6,1147.2,2581.2
+3320-VEOYC,14,13-24,Month-to-month,Fiber optic,No,Electronic check,95.6,1147.2,1338.4
+4690-PKDQG,42,25-48,Month-to-month,Fiber optic,No,Electronic check,95.55,1146.6,4013.1
+5302-BDJNT,35,25-48,Month-to-month,Fiber optic,Yes,Electronic check,95.5,1146.0,3342.5
+0564-MUUQK,20,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),95.5,1146.0,1910.0
+4929-XIHVW,2,0-12,Month-to-month,Fiber optic,No,Credit card (automatic),95.5,1146.0,191.0
+9776-OJUZI,65,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.45,1145.4,6204.25
+0701-RFGFI,49,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.4,1144.8,4674.6
+4724-WXVWF,48,25-48,Month-to-month,Fiber optic,Yes,Electronic check,95.4,1144.8,4579.2
+0396-YCHWO,36,25-48,Month-to-month,Fiber optic,No,Electronic check,95.4,1144.8,3434.4
+9279-CJEOJ,21,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.4,1144.8,2003.4
+2984-AFWNC,3,0-12,Month-to-month,Fiber optic,No,Electronic check,95.4,1144.8,286.2
+8755-IWJHN,69,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.35,1144.2,6579.15
+2386-OWURY,58,49-72,Month-to-month,Fiber optic,Yes,Electronic check,95.3,1143.6,5527.4
+8421-WZOOW,57,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.3,1143.6,5432.1
+9921-EZKBY,33,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.3,1143.6,3144.9
+9793-WECQC,23,13-24,Month-to-month,Fiber optic,No,Mailed check,95.3,1143.6,2191.9
+2824-MYYBN,37,25-48,Month-to-month,Fiber optic,No,Electronic check,95.25,1143.0,3524.25
+1960-UYCNN,10,0-12,Month-to-month,Fiber optic,No,Electronic check,95.25,1143.0,952.5
+5982-FPVQN,37,25-48,Month-to-month,Fiber optic,No,Electronic check,95.15,1141.8,3520.55
+3003-CMDUU,25,25-48,Month-to-month,Fiber optic,Yes,Electronic check,95.15,1141.8,2378.75
+2270-CHBFN,44,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.1,1141.2,4184.4
+6075-SLNIL,38,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),95.1,1141.2,3613.8
+6242-MBHPK,23,13-24,Month-to-month,Fiber optic,No,Electronic check,95.1,1141.2,2187.3
+5382-SOYZL,22,13-24,Month-to-month,Fiber optic,No,Electronic check,95.1,1141.2,2092.2
+5183-SNMJQ,10,0-12,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.1,1141.2,951.0
+3951-NJCVI,42,25-48,Month-to-month,Fiber optic,No,Electronic check,95.05,1140.6,3992.1
+2823-LKABH,18,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),95.05,1140.6,1710.9
+5119-KEPFY,36,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),95.0,1140.0,3420.0
+2105-PHWON,33,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.0,1140.0,3135.0
+2475-MROZF,30,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),95.0,1140.0,2850.0
+1194-HVAIF,27,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),95.0,1140.0,2565.0
+4391-LNRXK,22,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),94.95,1139.4,2088.9
+3452-GWUIN,19,13-24,Month-to-month,Fiber optic,No,Electronic check,94.95,1139.4,1804.05
+2359-KLTEK,41,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),94.9,1138.8,3890.9
+9714-EDSUC,4,0-12,Month-to-month,Fiber optic,Yes,Mailed check,94.9,1138.8,379.6
+7398-SKNQZ,3,0-12,Month-to-month,Fiber optic,No,Electronic check,94.9,1138.8,284.7
+5150-ITWWB,3,0-12,Month-to-month,Fiber optic,No,Electronic check,94.85,1138.2,284.55
+7982-VCELR,36,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),94.8,1137.6,3412.8
+7225-CBZPL,17,13-24,Month-to-month,Fiber optic,No,Electronic check,94.8,1137.6,1611.6
+0060-FUALY,59,49-72,Month-to-month,Fiber optic,No,Electronic check,94.75,1137.0,5590.25
+5144-TVGLP,38,25-48,Month-to-month,Fiber optic,No,Electronic check,94.75,1137.0,3600.5
+3096-GKWEB,18,13-24,Month-to-month,Fiber optic,No,Electronic check,94.75,1137.0,1705.5
+5168-MSWXT,8,0-12,Month-to-month,Fiber optic,No,Electronic check,94.75,1137.0,758.0
+6350-XFYGW,4,0-12,Month-to-month,Fiber optic,No,Electronic check,94.75,1137.0,379.0
+1472-TNCWL,36,25-48,Month-to-month,Fiber optic,No,Electronic check,94.7,1136.4,3409.2
+0129-KPTWJ,72,49-72,Month-to-month,Fiber optic,No,Electronic check,94.65,1135.8,6814.8
+6173-GOLSU,67,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),94.65,1135.8,6341.55
+0848-ZGQIJ,16,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),94.65,1135.8,1514.4
+6583-KQJLK,15,13-24,Month-to-month,Fiber optic,No,Electronic check,94.65,1135.8,1419.75
+4070-OKWVH,52,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),94.6,1135.2,4919.2
+9058-MJLZC,24,13-24,Month-to-month,Fiber optic,No,Electronic check,94.6,1135.2,2270.4
+5439-WIKXB,41,25-48,Month-to-month,Fiber optic,No,Electronic check,94.55,1134.6,3876.55
+6522-YRBXD,35,25-48,Month-to-month,Fiber optic,No,Electronic check,94.55,1134.6,3309.25
+3338-CVVEH,12,0-12,Month-to-month,Fiber optic,No,Electronic check,94.55,1134.6,1134.6
+9699-UBQFS,43,25-48,Month-to-month,Fiber optic,No,Electronic check,94.5,1134.0,4063.5
+5899-OUVKV,31,25-48,Month-to-month,Fiber optic,No,Electronic check,94.5,1134.0,2929.5
+7271-AJDTL,55,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),94.45,1133.4,5194.75
+9058-HRZSV,65,49-72,Month-to-month,Fiber optic,No,Electronic check,94.4,1132.8,6136.0
+2267-FPIMA,50,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),94.4,1132.8,4720.0
+2347-WKKAE,42,25-48,Month-to-month,Fiber optic,No,Electronic check,94.4,1132.8,3964.8
+5461-QKNTN,43,25-48,Month-to-month,Fiber optic,Yes,Electronic check,94.3,1131.6,4054.9
+5274-XHAKY,41,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),94.3,1131.6,3866.3
+0730-KOAVE,30,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),94.3,1131.6,2829.0
+9919-KNPOO,21,13-24,Month-to-month,Fiber optic,No,Electronic check,94.3,1131.6,1980.3
+1728-CXQBE,64,49-72,Month-to-month,Fiber optic,No,Electronic check,94.25,1131.0,6032.0
+7789-CRUVC,61,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),94.2,1130.4,5746.2
+0082-OQIQY,29,25-48,Month-to-month,Fiber optic,Yes,Electronic check,94.2,1130.4,2731.8
+5935-FCCNB,17,13-24,Month-to-month,Fiber optic,No,Electronic check,94.2,1130.4,1601.4
+9093-FPDLG,11,0-12,Month-to-month,Fiber optic,Yes,Electronic check,94.2,1130.4,1036.2
+1346-PJWTK,61,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),94.15,1129.8,5743.15
+5334-JLAXU,60,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),94.1,1129.2,5646.0
+4760-THGOT,43,25-48,Month-to-month,Fiber optic,No,Electronic check,94.1,1129.2,4046.3
+9360-OMDZZ,24,13-24,Month-to-month,Fiber optic,No,Electronic check,94.1,1129.2,2258.4
+8161-QYMTT,7,0-12,Month-to-month,Fiber optic,No,Electronic check,94.1,1129.2,658.7
+8087-LGYHQ,9,0-12,Month-to-month,Fiber optic,No,Electronic check,94.05,1128.6,846.45
+6137-NICCO,6,0-12,Month-to-month,Fiber optic,No,Mailed check,94.05,1128.6,564.3
+2267-WTPYD,57,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),94.0,1128.0,5358.0
+6833-JMZYP,15,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),94.0,1128.0,1410.0
+0111-KLBQG,32,25-48,Month-to-month,Fiber optic,No,Mailed check,93.95,1127.4,3006.4
+1608-GMEWB,45,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),93.9,1126.8,4225.5
+7268-IGMFD,18,13-24,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),93.9,1126.8,1690.2
+5002-GCQFH,49,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),93.85,1126.2,4598.65
+3062-ICYZQ,51,49-72,Month-to-month,Fiber optic,No,Electronic check,93.8,1125.6,4783.8
+7852-LECYP,13,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),93.8,1125.6,1219.4
+0376-OIWME,36,25-48,Month-to-month,Fiber optic,No,Electronic check,93.6,1123.2,3369.6
+7402-EYFXX,26,25-48,Month-to-month,Fiber optic,No,Electronic check,93.6,1123.2,2433.6
+3316-UWXUY,50,49-72,Month-to-month,Fiber optic,Yes,Credit card (automatic),93.5,1122.0,4675.0
+0674-DGMAQ,32,25-48,Month-to-month,Fiber optic,No,Electronic check,93.5,1122.0,2992.0
+2985-FMWYF,23,13-24,Month-to-month,Fiber optic,No,Electronic check,93.5,1122.0,2150.5
+1685-BQULA,40,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),93.4,1120.8,3736.0
+6578-KRMAW,32,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),93.4,1120.8,2988.8
+6300-BWMJX,59,49-72,Month-to-month,Fiber optic,Yes,Electronic check,93.35,1120.2,5507.65
+7422-WNBTY,33,25-48,Month-to-month,Fiber optic,No,Electronic check,93.35,1120.2,3080.55
+3144-KMTWZ,71,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),93.25,1119.0,6620.75
+4250-WAROZ,60,49-72,Month-to-month,Fiber optic,No,Electronic check,93.25,1119.0,5595.0
+1485-YDHMM,52,49-72,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),93.25,1119.0,4849.0
+5482-VXSXJ,22,13-24,Month-to-month,Fiber optic,No,Mailed check,93.2,1118.4,2050.4
+2371-JQHZZ,24,13-24,Month-to-month,Fiber optic,No,Electronic check,93.0,1116.0,2232.0
+5141-ZUVBH,9,0-12,Month-to-month,Fiber optic,Yes,Bank transfer (automatic),93.0,1116.0,837.0
+0943-ZQPXH,44,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),92.95,1115.4,4089.8
+7483-IQWIB,37,25-48,Month-to-month,Fiber optic,No,Electronic check,92.95,1115.4,3439.15
+6986-IXNDM,14,13-24,Month-to-month,Fiber optic,No,Electronic check,92.9,1114.8,1300.6
+1930-WNXSB,58,49-72,Month-to-month,Fiber optic,No,Electronic check,92.85,1114.2,5385.3
+2074-GUHPQ,17,13-24,Month-to-month,Fiber optic,Yes,Credit card (automatic),92.7,1112.4,1575.9
+6198-RTPMF,17,13-24,Month-to-month,Fiber optic,No,Electronic check,92.6,1111.2,1574.2
+3162-ZJZFU,53,49-72,Month-to-month,Fiber optic,Yes,Electronic check,92.55,1110.6,4905.15
+5977-CKHON,43,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),92.55,1110.6,3979.65
+7668-XCFYV,17,13-24,Month-to-month,Fiber optic,No,Electronic check,92.55,1110.6,1573.35
+3466-RITXD,26,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),92.4,1108.8,2402.4
+4879-GZLFH,42,25-48,Month-to-month,Fiber optic,No,Electronic check,92.15,1105.8,3870.3
+3318-NMQXL,3,0-12,Month-to-month,Fiber optic,No,Electronic check,92.0,1104.0,276.0
+2974-GGUXS,36,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),91.95,1103.4,3310.2
+0595-ITUDF,64,49-72,Month-to-month,Fiber optic,No,Electronic check,91.8,1101.6,5875.2
+3717-LNXKW,38,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),91.7,1100.4,3484.6
+5712-AHQNN,43,25-48,Month-to-month,Fiber optic,No,Electronic check,91.65,1099.8,3940.95
+4001-TSBTV,58,49-72,Month-to-month,Fiber optic,No,Electronic check,91.55,1098.6,5309.9
+0093-EXYQL,40,25-48,Month-to-month,Fiber optic,No,Electronic check,91.55,1098.6,3662.0
+4583-PARNH,16,13-24,Month-to-month,Fiber optic,Yes,Electronic check,91.55,1098.6,1464.8
+6745-JEFZB,35,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),91.5,1098.0,3202.5
+9402-ORRAH,15,13-24,Month-to-month,Fiber optic,No,Electronic check,91.5,1098.0,1372.5
+4927-WWOOZ,2,0-12,Month-to-month,Fiber optic,No,Electronic check,91.45,1097.4,182.9
+9904-EHEVJ,32,25-48,Month-to-month,Fiber optic,No,Mailed check,91.35,1096.2,2923.2
+8849-AYPTR,33,25-48,Month-to-month,Fiber optic,No,Electronic check,91.25,1095.0,3011.25
+0365-TRTPY,37,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),91.2,1094.4,3374.4
+9576-SYUHJ,37,25-48,Month-to-month,Fiber optic,No,Electronic check,91.15,1093.8,3372.55
+5091-HFAZW,2,0-12,Month-to-month,Fiber optic,No,Electronic check,91.15,1093.8,182.3
+6818-DJXAA,10,0-12,Month-to-month,Fiber optic,Yes,Electronic check,91.1,1093.2,911.0
+2573-GYRUU,48,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),91.05,1092.6,4370.4
+5222-IMUKT,32,25-48,Month-to-month,Fiber optic,No,Electronic check,91.05,1092.6,2913.6
+2378-HTWFW,35,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),91.0,1092.0,3185.0
+5213-TWWJU,28,25-48,Month-to-month,Fiber optic,Yes,Electronic check,91.0,1092.0,2548.0
+1379-FRVEB,15,13-24,Month-to-month,Fiber optic,No,Electronic check,91.0,1092.0,1365.0
+8189-XRIKE,32,25-48,Month-to-month,Fiber optic,No,Electronic check,90.95,1091.4,2910.4
+8563-OYMQY,17,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),90.95,1091.4,1546.15
+2988-GBIVW,70,49-72,Month-to-month,Fiber optic,No,Electronic check,90.85,1090.2,6359.5
+8189-HBVRW,53,49-72,Month-to-month,Fiber optic,No,Electronic check,90.8,1089.6,4812.4
+0112-QAWRZ,16,13-24,Month-to-month,Fiber optic,No,Bank transfer (automatic),90.8,1089.6,1452.8
+8622-ZLFKO,6,0-12,Month-to-month,Fiber optic,No,Electronic check,90.75,1089.0,544.5
+4137-BTIKL,2,0-12,Month-to-month,Fiber optic,No,Mailed check,90.75,1089.0,181.5
+6794-HKIAJ,62,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),90.7,1088.4,5623.4
+9281-OFDMF,39,25-48,Month-to-month,Fiber optic,No,Electronic check,90.7,1088.4,3537.3
+5692-ICXLW,31,25-48,Month-to-month,Fiber optic,No,Electronic check,90.7,1088.4,2811.7
+3771-PZOBW,20,13-24,Month-to-month,Fiber optic,No,Credit card (automatic),90.7,1088.4,1814.0
+0577-WHMEV,16,13-24,Month-to-month,Fiber optic,No,Electronic check,90.7,1088.4,1451.2
+0432-CAJZV,3,0-12,Month-to-month,Fiber optic,No,Mailed check,90.7,1088.4,272.1
+6908-VVYHM,65,49-72,Month-to-month,Fiber optic,No,Electronic check,90.65,1087.8,5892.25
+2495-KZNFB,33,25-48,Month-to-month,Fiber optic,No,Electronic check,90.65,1087.8,2991.45
+5339-PXDVH,4,0-12,Month-to-month,Fiber optic,No,Electronic check,90.65,1087.8,362.6
+7928-VJYAB,11,0-12,Month-to-month,Fiber optic,No,Electronic check,90.6,1087.2,996.6
+1020-JPQOW,56,49-72,Month-to-month,Fiber optic,Yes,Electronic check,90.55,1086.6,5070.8
+5325-UWTWJ,31,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),90.55,1086.6,2807.05
+6741-EGCBI,30,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),90.5,1086.0,2715.0
+4918-FYJNT,55,49-72,Month-to-month,Fiber optic,Yes,Electronic check,90.45,1085.4,4974.75
+6507-ZJSUR,23,13-24,Month-to-month,Fiber optic,No,Electronic check,90.45,1085.4,2080.35
+7449-HVPIV,55,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),90.4,1084.8,4972.0
+5131-PONJI,49,49-72,Month-to-month,Fiber optic,No,Credit card (automatic),90.4,1084.8,4429.6
+8782-LKFPK,44,25-48,Month-to-month,Fiber optic,No,Mailed check,90.4,1084.8,3977.6
+8266-VBFQL,4,0-12,Month-to-month,Fiber optic,Yes,Electronic check,90.4,1084.8,361.6
+0258-NOKBL,3,0-12,Month-to-month,Fiber optic,No,Electronic check,90.4,1084.8,271.2
+9469-WEJBT,37,25-48,Month-to-month,Fiber optic,Yes,Electronic check,90.35,1084.2,3342.95
+8212-DJRCH,5,0-12,Month-to-month,Fiber optic,No,Mailed check,90.35,1084.2,451.75
+0139-IVFJG,2,0-12,Month-to-month,Fiber optic,No,Electronic check,90.35,1084.2,180.7
+8012-SOUDQ,43,25-48,Month-to-month,Fiber optic,No,Electronic check,90.25,1083.0,3880.75
+4813-HQMGZ,8,0-12,Month-to-month,Fiber optic,Yes,Electronic check,90.25,1083.0,722.0
+1173-NOEYG,27,25-48,Month-to-month,Fiber optic,No,Bank transfer (automatic),90.15,1081.8,2434.05
+9921-QFQUL,23,13-24,Month-to-month,Fiber optic,No,Mailed check,90.15,1081.8,2073.45
+6969-MVBAI,9,0-12,Month-to-month,Fiber optic,No,Electronic check,90.1,1081.2,810.9
+1941-HOSAM,1,0-12,Month-to-month,Fiber optic,No,Electronic check,90.1,1081.2,90.1
+8058-DMYRU,54,49-72,Month-to-month,Fiber optic,No,Electronic check,90.05,1080.6,4862.7
+3154-CFSZG,47,25-48,Month-to-month,Fiber optic,No,Electronic check,90.05,1080.6,4232.35
+3161-GETRM,34,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),90.05,1080.6,3061.7
+6267-DCFFZ,30,25-48,Month-to-month,Fiber optic,No,Electronic check,90.05,1080.6,2701.5
+4183-MYFRB,21,13-24,Month-to-month,Fiber optic,No,Electronic check,90.05,1080.6,1891.05
+2207-QPJED,37,25-48,Month-to-month,Fiber optic,Yes,Electronic check,90.0,1080.0,3330.0
+2322-VCZHZ,23,13-24,Month-to-month,Fiber optic,No,Electronic check,90.0,1080.0,2070.0
+1302-UHBDD,20,13-24,Month-to-month,Fiber optic,No,Electronic check,89.95,1079.4,1799.0
+2139-FQHLM,19,13-24,Month-to-month,Fiber optic,Yes,Mailed check,89.95,1079.4,1709.05
+1215-FIGMP,60,49-72,Month-to-month,Fiber optic,No,Bank transfer (automatic),89.9,1078.8,5394.0
+4811-JBUVU,30,25-48,Month-to-month,Fiber optic,Yes,Credit card (automatic),89.9,1078.8,2697.0
+8751-EDEKA,28,25-48,Month-to-month,Fiber optic,No,Credit card (automatic),89.9,1078.8,2517.2

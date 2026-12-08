@@ -1,5 +1,6 @@
 """Project configuration: relative paths and reproducibility constants."""
 
+import os
 from pathlib import Path
 
 # Root directory of the repository (resolved relative to this file)
@@ -15,7 +16,17 @@ RAW_DATA_PATH: Path = RAW_DATA_DIR / "Telco-Customer-Churn.csv"
 CLEAN_DATA_PATH: Path = PROCESSED_DATA_DIR / "telco_clean.csv"
 PREDICTIONS_PATH: Path = PROCESSED_DATA_DIR / "predictions.csv"
 POWERBI_EXPORT_PATH: Path = PROCESSED_DATA_DIR / "powerbi_export.csv"
-SQLITE_DB_PATH: Path = DATA_DIR / "churn.db"
+
+# PostgreSQL connection (Docker container from docker-compose.yml)
+PG_HOST: str = os.getenv("PG_HOST", "localhost")
+PG_PORT: str = os.getenv("PG_PORT", "5432")
+PG_DB: str = os.getenv("PG_DB", "churn_db")
+PG_USER: str = os.getenv("PG_USER", "churn_user")
+PG_PASSWORD: str = os.getenv("PG_PASSWORD", "churn_password")
+DATABASE_URL: str = os.getenv(
+    "DATABASE_URL",
+    f"postgresql+psycopg2://{PG_USER}:{PG_PASSWORD}@{PG_HOST}:{PG_PORT}/{PG_DB}",
+)
 
 # SQL, reports, and dashboard paths
 SQL_DIR: Path = PROJECT_ROOT / "sql"

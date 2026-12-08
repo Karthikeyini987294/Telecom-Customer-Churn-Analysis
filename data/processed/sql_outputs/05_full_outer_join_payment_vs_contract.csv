@@ -1,0 +1,13 @@
+contract,payment_method,retained_count,churned_count,churn_pct,retained_avg_charge,churned_avg_charge
+Month-to-month,Electronic check,856,994,53.73,71.75,77.78
+Month-to-month,Bank transfer (automatic),388,201,34.13,65.82,75.38
+Month-to-month,Credit card (automatic),365,178,32.78,64.15,74.92
+Month-to-month,Mailed check,611,282,31.58,42.68,53.35
+One year,Electronic check,283,64,18.44,76.39,91.04
+One year,Credit card (automatic),357,41,10.3,65.85,86.45
+One year,Bank transfer (automatic),353,38,9.72,65.89,82.29
+Two year,Electronic check,155,13,7.74,84.01,88.18
+One year,Mailed check,314,23,6.82,42.39,70.43
+Two year,Bank transfer (automatic),545,19,3.37,63.95,95.41
+Two year,Credit card (automatic),568,13,2.24,64.02,82.06
+Two year,Mailed check,379,3,0.79,38.53,46.45

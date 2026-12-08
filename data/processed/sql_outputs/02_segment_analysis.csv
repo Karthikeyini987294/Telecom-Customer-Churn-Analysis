@@ -1,0 +1,27 @@
+dimension,segment,customer_count,churned_count,churn_pct,monthly_revenue_lost
+Contract,Month-to-month,3875,1655,42.71,120847.1
+Contract,One year,1473,166,11.27,14118.45
+Contract,Two year,1695,48,2.83,4165.3
+Dependents,No,4933,1543,31.28,115376.5
+Dependents,Yes,2110,326,15.45,23754.35
+InternetService,Fiber optic,3096,1297,41.89,114300.05
+InternetService,DSL,2421,459,18.96,22529.2
+InternetService,No,1526,113,7.4,2301.6
+OnlineSecurity,No,5024,1574,31.33,115064.35
+OnlineSecurity,Yes,2019,295,14.61,24066.5
+PaperlessBilling,Yes,4171,1400,33.57,109510.0
+PaperlessBilling,No,2872,469,16.33,29620.85
+Partner,No,3641,1200,32.96,85741.15
+Partner,Yes,3402,669,19.66,53389.7
+PaymentMethod,Electronic check,2365,1071,45.29,84288.75
+PaymentMethod,Mailed check,1612,308,19.11,16803.6
+PaymentMethod,Bank transfer (automatic),1544,258,16.71,20091.9
+PaymentMethod,Credit card (automatic),1522,232,15.24,17946.6
+SeniorCitizen,Yes,1142,476,41.68,38419.6
+SeniorCitizen,No,5901,1393,23.61,100711.25
+TechSupport,No,4999,1559,31.19,113011.4
+TechSupport,Yes,2044,310,15.17,26119.45
+tenure_group,0-12,2186,1037,47.44,68954.25
+tenure_group,13-24,1024,294,28.71,23081.65
+tenure_group,25-48,1594,325,20.39,27462.5
+tenure_group,49-72,2239,213,9.51,19632.45
