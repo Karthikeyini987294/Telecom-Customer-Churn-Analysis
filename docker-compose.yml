@@ -3,16 +3,14 @@ services:
     image: postgres:16-alpine
     container_name: telco_churn_postgres
     restart: unless-stopped
-    environment:
-      POSTGRES_DB: churn_db
-      POSTGRES_USER: churn_user
-      POSTGRES_PASSWORD: churn_password
+    env_file:
+      - .env
     ports:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U churn_user -d churn_db"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
       interval: 5s
       timeout: 5s
       retries: 10
